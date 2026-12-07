@@ -15,7 +15,7 @@ Designed specifically for [Feroxi Forge](https://rust.penthux.net), it proved so
 - [Installation](#installation)
 - [Configure dotenv file](#configure-dotenv-file)
 - [Running & Automation](#running--automation)
-- [JSON Output & Troubleshooting](#json-output)
+- [JSON Output](#json-output)
 - [Troubleshooting](troubleshooting)
 - [License](#license)
 
@@ -211,7 +211,7 @@ The script outputs structured telemetry to `~/.config/rust.d_live/rustserver_jso
 - If queries cannot retrieve any specific data value, a `N/A` object is displayed. 
 - If queries fail, an `error` object is appended and the status flags as `❌ OFFLINE`.
 
-# Troubleshooting
+## Troubleshooting
 
 `Rust.d Live` works, and has been working, on our live and test servers very well without any issues since it was first implemented. It's useful to bear in mind that 
 
