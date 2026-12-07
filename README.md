@@ -151,7 +151,7 @@ chmod 640 ~/.config/rust.d_live/server_env/.rustserver.env
 **EXAMPLE:**
 ```BASH
 # Discord Webhook key-value pair
-DISCORD_WEBHOOK_URL="PASTE_THE_DISCORD_WEBHOOK_KEY-VALYE_PAIR_HERE"
+DISCORD_WEBHOOK_URL="PASTE_THE_DISCORD_WEBHOOK_KEY-VALUE_PAIR_HERE"
 ```
 
 ## Running & Automation
