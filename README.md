@@ -28,6 +28,7 @@ Designed specifically for [Feroxi Forge](https://rust.penthux.net), it proved so
 - In-place Discord update creates (on first run) a single persistent Discord message embed and updates it, rather than spamming channel notifications. It automagically posts a new embed if an existing one is deleted.
 - A centralised dotenv config manages all credentials, secrets and settings inside `.rustserver.env`.
 - Uses standardised exit status codes, returning `0` for `ONLINE` and `1` for `OFFLINE` to integrate smoothly with shell scripts and cron.
+- `Rust.d Live` offers extensive customisation options via the .env file, giving server owners full control over aesthetics, update intervals and webhook embeds.
 
 ## Files
 
