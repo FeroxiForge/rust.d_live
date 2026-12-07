@@ -74,8 +74,8 @@ This screenshot was taken directly from [Feroxi Forge Discord server](https://di
 
 ## Directory Layout
 
-**ADVISORY:**
-The dotenv file contains secrets that must never be disclosed publicly. Therefore, configuration and cache files should be stored within the users `~/.config` directory. This is prudent, if not expected.
+**ADVISORY:**     
+The dotenv file contains secrets that must never be disclosed publicly. Therefore, configuration and cache files should be stored within the user `~/.config` directory with the correct permissions. This is prudent, if not expected.
 
 Suggested directory structure:
 
