@@ -14,7 +14,8 @@
 # 2026-10-19 - v1.06 - Exaga/Iana : system-agnostic configurable paths
 # 2026-10-19 - v1.07 - Exaga/Iana : portable configuration block and import fix
 # 2026-11-05 - v1.08 - Exaga/Iana : added seed and world size network queries
-# 2026-12-05 - v2.10 - Exaga      : added Discord Webhook embed live updates
+# 2026-12-04 - v2.10 - Exaga      : added Discord Webhook embed live updates
+# 2026-12-05 - v2.12 - Iana       : added Used RAM to Discord embed outpu
 # 2026-12-06 - v3.15 - Exaga      : user config set/loads via dotenv variables
 #
 # Queries the LIVE Rust server via Steam A2S_INFO and WebRCON and writes a 
