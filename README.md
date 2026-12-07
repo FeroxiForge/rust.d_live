@@ -16,7 +16,7 @@ Designed specifically for [Feroxi Forge](https://rust.penthux.net), it proved so
 - [Configure dotenv file](#configure-dotenv-file)
 - [Running & Automation](#running--automation)
 - [JSON Output](#json-output)
-- [Troubleshooting](troubleshooting)
+- [Troubleshooting](#troubleshooting)
 - [License](#license)
 
 ## Features
