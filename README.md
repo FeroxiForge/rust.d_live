@@ -48,11 +48,11 @@ Designed specifically for [Feroxi Forge](https://rust.penthux.net), it proved so
 : Automatically created and maintained/updated by the running `rust.d_live.py` script process. The `rust_status_live.json` file will only appear on your system after the `rust.d_live.py` script is initially executed, and is not included in this repository.
 
 `ff_rust.d_alive.png`
-: Rust.d Live Alive icon. Brushed metal CLI prompt with neon green ECG pulse. Created in [GIMP](https://www.gimp.org/) for a Discord Webhook icon.
+: Rust.d Live Alive icon. Brushed metal CLI prompt with neon green ECG pulse. Created in [GIMP](https://www.gimp.org/) for a Discord Webhook icon.     
 `ff_rust.d_pulse.png`
-: Rust.d Live Pulse icon. Brushed metal CLI prompt with neon red ECG pulse. Created in [GIMP](https://www.gimp.org/) for a Discord Webhook icon.
+: Rust.d Live Pulse icon. Brushed metal CLI prompt with neon red ECG pulse. Created in [GIMP](https://www.gimp.org/) for a Discord Webhook icon.     
 `ff_rust.d_spirit.png`
-: Rust.d Live Spirit icon. Brushed metal CLI prompt with neon cyan ECG pulse. Created in [GIMP](https://www.gimp.org/) for a Discord Webhook icon.
+: Rust.d Live Spirit icon. Brushed metal CLI prompt with neon cyan ECG pulse. Created in [GIMP](https://www.gimp.org/) for a Discord Webhook icon.     
 
 `rust.d_live_discord_embed.jpg`
 : Screenshot of a live, active, and working Discord channel embed, configured with a Discord Webhook, and populated by `rust.d_live.py` running via a scheduled cron job on the [Feroxi Forge](https://penthux.net) web server. This is just a visual example of working `rust.d_live.py` results, and serves no other practical purpose.
