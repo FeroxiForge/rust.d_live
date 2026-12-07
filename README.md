@@ -70,7 +70,7 @@ This screenshot was taken directly from [Feroxi Forge Discord server](https://di
 - **Optional:** Discord Webhook URL for live status notifications. For the purpose of continuous current updates, `rust.d_live.py` can be run on a periodic schedule via a cron job. 
 
 **USER NOTE:**
-- Throughout this README there will be references to `~/` which is the tilde path for the user's home directory. The old-school convention of expressing an explicit PATH to the home directory is `/home/username/` and the more modern method is a simpler `/home/user/`. They all mean the same thing, and treat them as such in this document.
+- Throughout this README document there will be references to `~/` which is the tilde path for the user's home directory. The old-school convention of expressing an explicit PATH to the home directory is `/home/username/` and the more modern method is a simpler `/home/user/`. They all mean the same thing, and treat them as such in this document.
 
 ## Directory Layout
 
