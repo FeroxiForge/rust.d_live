@@ -34,7 +34,7 @@ Designed specifically for [Feroxi Forge](https://rust.penthux.net), it proved so
 - `Rust.d Live` offers extensive customisation options via the `rust.d_live.py` script code and `.rustserver.env` dotenv file.
 - [Rust](https://facepunch.com) server owners have full control over aesthetics, output content, update intervals and webhook embeds.
 - You're welcome to fork it, modify it, make it your own and adapt it to fit your setup.
-- Released under the [MIT License](LICENSE), so do whatever you like with it, as long as the original copyright notice is kept intact.
+- Released under the [MIT License](LICENSE), so do whatever you like with it as long as the original copyright notice is kept intact.
 
 ## Files
 
@@ -182,7 +182,7 @@ Open your crontab (`crontab -e`) and add a schedule entry (for example, running 
 
 **NOTE:** 
 Prefix the command with `TZ=Region/Locality` if you want to override the host server's time zone used in the Discord embed footer.
-- For instance, if your local time zone differs from that of your `RustDedicated` server (e.g., your server is hosted in `America/New_York` while your physical location is `Europe/Paris`), you may want timestamps to reflect your local time zone rather than the server's.
+- For instance, if your local time zone differs from that of your `RustDedicated` server (e.g. your server is hosted in `America/New_York` while your physical location is `Europe/Paris`), you may want timestamps to reflect your local time zone rather than the server's.
 
 **Example (1):** to run every 5 minutes, with America/Chicago as your US Central Standard Time locality:
 ```cron
