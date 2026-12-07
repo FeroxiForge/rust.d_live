@@ -213,7 +213,9 @@ The script outputs structured telemetry to `~/.config/rust.d_live/rustserver_jso
 
 ## Troubleshooting
 
-`Rust.d Live` works, and has been working, on our live and test servers very well without any issues since it was first implemented. It's useful to bear in mind that 
+`Rust.d Live` works, and has been working, on Feroxi Forge live and test `RustDedicated` servers very well without any issues since it was first implemented. It's useful to bear in mind that many problems arise from network issues. That being said, if the `RustDedicated` server is stopped, or becomes inaccessible for reasons outside of your control, `rust.d_live.py` operations will continue to function normally, but will just not be updating any metrics stored in `rust_status_live.json` until it can communicate with the server once again.
+
+Furthermore, when communication is interrupted to the `RustDedicated` server, the same applies to any Discord Webhooks that are in place. `Rust.d Live` only updates when new metrics have been stored. So if/when the `RustDedicated` server is inaccessible `rust.d_live.py` will just carry on running as usual, while the last updated Discord embed will remain in place in the designated output channel, and it'll resume updating once communications have been restored with the Rust server.
 
 **Troubleshooting steps:**
 - Check for **missing dependencies** by re-running `pip install --user` under the same user that's executing the script and/or cron.
