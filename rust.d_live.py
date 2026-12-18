@@ -17,6 +17,7 @@
 # 2026-12-04 - v2.10 - Exaga      : added Discord Webhook embed live updates
 # 2026-12-05 - v2.12 - Iana       : added Used RAM to Discord embed output
 # 2026-12-06 - v3.15 - Exaga      : user config set/loads via dotenv variables
+# 2026-12-18 - v3.16 - Exaga      : Reset WebRCON and A2S priorities 
 #
 # Queries the LIVE Rust server via Steam A2S_INFO and WebRCON and writes a 
 # local JSON cache. These values can then be used to populate a webpage or 
@@ -360,8 +361,8 @@ def main():
         "collected_at": utc_now(),
         "status": "ONLINE" if a2s_data or rcon_data else "OFFLINE",
         "discord_msg_id": prev_msg_id,
-        "server_name": a2s_data.get("server_name", rcon_data.get("rcon_server_name")),
-        "players": a2s_data.get("players", rcon_data.get("rcon_players")),
+        "server_name": rcon_data.get("rcon_server_name", a2s_data.get("server_name")),
+        "players": rcon_data.get("rcon_players", a2s_data.get("players")),
         "max_players": a2s_data.get("max_players", rcon_data.get("rcon_max_players")),
         "world_seed": rcon_data.get("world_seed"),
         "world_size": rcon_data.get("world_size"),
