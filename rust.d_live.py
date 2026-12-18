@@ -85,7 +85,7 @@ except ImportError:
     sys.exit(1)
 
 # Rust.d Live version
-RUSTD_VERSION = "3.15"
+RUSTD_VERSION = "3.16"
 
 # Secret RCON passwd and JSON schema
 ENV_PATH = Path.home() / ".config/rust.d_live/server_env/.rustserver.env"
